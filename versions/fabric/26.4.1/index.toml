@@ -91,6 +91,10 @@ file = "mods/c2me-fabric.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/calcmod.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/cape-provider.pw.toml"
 metafile = true
 
@@ -124,6 +128,10 @@ metafile = true
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/ears.pw.toml"
 metafile = true
 
 [[files]]
@@ -224,6 +232,10 @@ metafile = true
 
 [[files]]
 file = "mods/ok-zoomer.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/optigui.pw.toml"
 metafile = true
 
 [[files]]
